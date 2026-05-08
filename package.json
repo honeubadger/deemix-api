@@ -6,8 +6,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "vercel dev",
-    "build": "tsc --noEmit"
+    "dev": "vercel dev"
   },
   "dependencies": {
     "deemix": "^3.6.14",
